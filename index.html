@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spencost - Support & Privacy</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --card-bg: #1c1c1e;
+            --text-primary: #ffffff;
+            --text-secondary: #8e8e93;
+            --accent-red: #ff453a;
+            --accent-green: #32d74b;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, var(--accent-red), var(--accent-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-top: 25px;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--accent-red);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+            margin-top: 10px;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.8;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #444;
+            font-size: 0.8rem;
+        }
+
+        /* Tabs for switching between Support and Privacy */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            gap: 10px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: 1px solid #333;
+            color: var(--text-secondary);
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background-color: var(--text-primary);
+            color: var(--bg-color);
+            border-color: var(--text-primary);
+        }
+
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Spencost</h1>
+            <p>Smart Subscription Manager & Tracker</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab('support')">Support</button>
+            <button class="tab-btn" onclick="openTab('privacy')">Privacy Policy</button>
+        </div>
+
+        <!-- SUPPORT SECTION -->
+        <div id="support" class="content-section active">
+            <div class="card">
+                <h2>Need Help?</h2>
+                <p>We are here to help you manage your subscriptions and save money. If you are experiencing issues with the app, have a feature request, or just want to say hi, please reach out.</p>
+                
+                <h3>Common Topics</h3>
+                <ul>
+                    <li>How to add a new subscription manually</li>
+                    <li>Understanding "Zombie" subscriptions</li>
+                    <li>Syncing issues across devices</li>
+                    <li>Restoring purchases</li>
+                </ul>
+
+                <h3>Contact Us</h3>
+                <p>For direct support, please email us at:</p>
+                <a href="mailto:tumoshe@icloud.com" class="contact-btn">tumoshe@icloud.com</a>
+            </div>
+        </div>
+
+        <!-- PRIVACY POLICY SECTION -->
+        <div id="privacy" class="content-section">
+            <div class="card">
+                <h2>Privacy Policy</h2>
+                <p><strong>Last Updated:</strong> October 26, 2023</p>
+                
+                <p>Liana Turner ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how your personal information is collected, used, and disclosed by Spencost.</p>
+
+                <h3>1. Data Collection</h3>
+                <p>Spencost is designed with privacy in mind. We do not sell your personal data to third parties.</p>
+                <ul>
+                    <li><strong>Usage Data:</strong> We may collect anonymous usage data to improve app performance and stability.</li>
+                    <li><strong>Subscription Data:</strong> Information about your subscriptions is stored locally on your device or in your private iCloud container. We do not have access to your financial credentials.</li>
+                </ul>
+
+                <h3>2. How We Use Your Information</h3>
+                <p>We use the collected information solely to provide and improve the functionality of the Spencost app. This includes calculating your monthly spending, identifying unused subscriptions, and generating reports.</p>
+
+                <h3>3. Third-Party Services</h3>
+                <p>The app may use third-party services that collect information used to identify you (e.g., for analytics or crash reporting). Please refer to the privacy policies of any third-party service providers used by the app.</p>
+
+                <h3>4. Security</h3>
+                <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+
+                <h3>5. Changes to This Privacy Policy</h3>
+                <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+
+                <h3>6. Contact Us</h3>
+                <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <a href="mailto:tumoshe@icloud.com" style="color: var(--accent-green);">tumoshe@icloud.com</a>.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2023 Liana Turner. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            // Hide all content sections
+            var i, content, tablinks;
+            content = document.getElementsByClassName("content-section");
+            for (i = 0; i < content.length; i++) {
+                content[i].classList.remove("active");
+            }
+
+            // Remove active class from all buttons
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+
+            // Show the specific tab content
+            document.getElementById(tabName).classList.add("active");
+
+            // Add active class to the button that opened the tab
+            event.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
